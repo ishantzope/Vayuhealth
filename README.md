@@ -1,6 +1,6 @@
-# RespiraShield 🌬️🛡️
+# VayuHealth 🌬️🛡️
 
-**RespiraShield** is an AI-driven platform that goes beyond displaying air quality data. It interprets environmental conditions (AQI, weather, pollutants) and cross-references them with your personal health profile to generate **tailored respiratory risk assessments** and **preventive recommendations** – including Ayurvedic home remedies.
+**VayuHealth** is an AI-driven platform that goes beyond displaying air quality data. It interprets environmental conditions (AQI, weather, pollutants) and cross-references them with your personal health profile to generate **tailored respiratory risk assessments** and **preventive recommendations** – including Ayurvedic home remedies.
 
 ## 🎯 Key Features
 - 📊 **Real‑time AQI & Weather Integration** – Aggregated from OpenWeather / IQAir / CPCB.
